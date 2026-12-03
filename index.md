@@ -59,8 +59,8 @@ AI
    *Effective Stabilized Self-training on Few-labeled Graph Data.*  
    **Information Sciences 2023**.
 
-5. Haoze Lv, Ning Lu, **Ziang Zhou**, Yew-Soon Ong, Shengcai Liu.
-    *AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design.*  
+5. Haoze Lv, Ning Lu, **Ziang Zhou**, Yew-Soon Ong, Shengcai Liu.  
+   *AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design.*  
    **AAAI 2027**.
 
 7. Ye, Haishan\*, **Ziang Zhou\***, Luo Luo, Tong Zhang.  
@@ -83,7 +83,7 @@ AI
   *Few-shot Classification on Graphs with Structural Regularized GCNs.* (2019)  
   [OpenReview](https://openreview.net/forum?id=r1znKiAcY7)
 
-- Baojun Wang, **Ziang Zhou**, Fei Mi, Lifeng Shang.
+- Baojun Wang, **Ziang Zhou**, Fei Mi, Lifeng Shang.   
   *StructZip: Compressing Large-Scale Structured Prompts to One Token via Learning Natural Language Descriptions*
 
 ---
