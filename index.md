@@ -19,13 +19,13 @@ I received my B.S. in Mathematics from **Fudan University** in June 2020, and my
 
 ## 💼 Experience
 
-- **Huawei Foundation Model Lab**  
+- **Foundation Model Lab**@Huawei   
 
   Jun 2026 – Present
   
   Agent ability for openPangu 2.0+ models
 
-- **Huawei Noah’s Ark Lab** (Intern)
+- **Noah’s Ark Lab**@Huawei  (Intern)
   
   Jul 2025 – Jan 2026
   
