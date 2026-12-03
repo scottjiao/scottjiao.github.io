@@ -21,12 +21,14 @@ I received my B.S. in Mathematics from **Fudan University** in June 2020, and my
 
 - **Huawei Foundation Model Lab**  
 
-  Jun 2026 – Present 
+  Jun 2026 – Present
+  
   Agent ability for openPangu 2.0+ models
 
 - **Huawei Noah’s Ark Lab** (Intern)
   
-  Jul 2025 – Jan 2026  
+  Jul 2025 – Jan 2026
+  
   Research on agentic reinforcement learning and tool search for large language models.
 
 ---
