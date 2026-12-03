@@ -64,7 +64,7 @@ AI
    **AAAI 2027**.
 
 7. Ye, Haishan\*, **Ziang Zhou\***, Luo Luo, Tong Zhang.  
-   *Decentralized Accelerated Proximal Gradient Descent.*
+   *Decentralized Accelerated Proximal Gradient Descent.*   
    **NeurIPS 2020**.
 
 8. Ye, Haishan, Luo Luo, **Ziang Zhou**, Tong Zhang.  
